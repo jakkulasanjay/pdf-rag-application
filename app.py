@@ -223,6 +223,8 @@ if uploaded_file is not None:
              idx = int(idx)
              rrf_scores[idx] = rrf_scores.get(idx, 0) + (
                  1 / (rrf_constant + rank)
+              chunks=chunks[idx]
+              st.write(chunks)
              )
 
         for rank, idx in enumerate(keyword_indices, start=1):
