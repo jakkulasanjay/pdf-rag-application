@@ -225,11 +225,12 @@ if uploaded_file is not None:
              rrf_scores[idx] = rrf_scores.get(idx, 0) + (
                  1 / (rrf_constant + rank))
              #document=document["text"]
-             st.write(type(document))
-             st.write(document)
+             #st.write(type(document))
+             #st.write(document)
              #st.write(document)
              
-
+        st.write(type(document[0]))
+        st.write(document[0])
         for rank, idx in enumerate(keyword_indices, start=1):
              idx = int(idx)
              rrf_scores[idx] = rrf_scores.get(idx, 0) + (
