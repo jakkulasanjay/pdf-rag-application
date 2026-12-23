@@ -236,7 +236,10 @@ if uploaded_file is not None:
              idx = int(idx)
              rrf_scores[idx] = rrf_scores.get(idx, 0) + (
                1 / (rrf_constant + rank)
+              
              )
+             st.write(type(document))
+             st.write(document[0]["text"])
 
         # 4. Select the combined candidate set
         candidate_indices = sorted(
