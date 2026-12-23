@@ -27,7 +27,7 @@ def load_models():
 
     generate = pipeline(
         "text-generation",
-            model="SmolLM2-360M",
+            model="HuggingFaceTB/SmolLM2-360M-Instruct",
 
         device=-1
     )
