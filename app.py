@@ -238,8 +238,8 @@ if uploaded_file is not None:
                1 / (rrf_constant + rank)
               
              )
-             st.write(type(document))
-             st.write(document[0]["text"])
+        st.write(type(document))
+        st.write(document[0]["text"])
 
         # 4. Select the combined candidate set
         candidate_indices = sorted(
@@ -313,7 +313,7 @@ if uploaded_file is not None:
         # -----------------------------
         # Prompt
         # -----------------------------
-        """
+        prompt=f"""
         You are a helpful document-based question-answering assistant.
 
         Use only the provided context to answer the question.
