@@ -27,7 +27,7 @@ def load_models():
 
     generate = pipeline(
         "text-generation",
-            model="Qwen/Qwen2.5-1.5B-Instruct",
+            model="SmolLM2-360M",
 
         device=-1
     )
