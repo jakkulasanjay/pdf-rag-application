@@ -327,7 +327,7 @@ if uploaded_file is not None:
         "The information is not available in the provided document."
 
         Context:
-        {context}
+        {content}
 
         Question:
         {question}
