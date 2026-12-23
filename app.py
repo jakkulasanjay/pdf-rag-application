@@ -224,7 +224,7 @@ if uploaded_file is not None:
              idx = int(idx)
              rrf_scores[idx] = rrf_scores.get(idx, 0) + (
                  1 / (rrf_constant + rank))
-             document=document[idx]
+             document=document["text"]
              st.write(document)
              
 
