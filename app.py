@@ -313,24 +313,26 @@ if uploaded_file is not None:
         # -----------------------------
         # Prompt
         # -----------------------------
+        """
+        You are a helpful document-based question-answering assistant.
 
-        prompt = f"""Answer the question using the document context.
+        Use only the provided context to answer the question.
 
         Instructions:
-          - Include the important details that directly answer the question.
-          - Use only information supported by the context.
-          - Explain the answer clearly in simple language.
-          - Do not repeat the question or copy unrelated text.
-          - If the context does not contain enough information, say:
-          "The information is not available in the provided document."
+        1. Write the answer in clear, natural language.
+        2. Do not copy raw chunks directly.
+        3. Organize the explanation into meaningful paragraphs.
+        4. Do not include syllabus headings or textbook references unless relevant.
+        5. If the context does not contain enough information, respond exactly:
+        "The information is not available in the provided document."
 
-          Document context:
-          {content}
+        Context:
+        {context}
 
-          Question: {question}
+        Question:
+        {question}
 
-          Answer:"""
-
+        Answer:"""
       
      
         # -----------------------------
